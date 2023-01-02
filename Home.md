@@ -11,7 +11,7 @@
 ---
 ### Documentação do projeto / project documentation:
 
-3. [Docs.](docs/indice.md#-índice-)
+3. [Docs.](https://github.com/Joao-Paulo-Silva/Lista-Encadeada-Implementacao/wiki/Index#-índice-)
 
 
 ## Português
