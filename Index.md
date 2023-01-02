@@ -9,7 +9,7 @@
 > 2. [**Produto** : ``produto.h``](produto#Português)
 > 3. [**Usuario** : ``usuario.h``](usuario#Português)
 > 4. [**Busca** : ``busca.h``](busca#Português)
-> 5. [**Manipulação de arquivos:** : ``arquivo.h``](arquivo.md#Português)
+> 5. [**Manipulação de arquivos:** : ``arquivo.h``](arquivo#Português)
 
 ## <p align = center> **INDEX** <p>
 
